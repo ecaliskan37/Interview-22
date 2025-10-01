@@ -12,7 +12,7 @@ const Timers = () => {
   const ref = useRef(0)
 
   useEffect(() => {
-    if (click && son != 1) {
+    if (click && son > 0) {
       ref.value = setInterval(() => {
         setSon(p => (p - 0.1).toFixed(1))
         setList(p => [...p, son])
